@@ -1,0 +1,1 @@
+Exercise a new head arriving during a direct merge.
