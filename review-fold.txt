@@ -1,0 +1,1 @@
+Exercise a replacement that keeps the same changed files.
